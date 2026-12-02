@@ -1,2 +1,11 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿using TerminalZoo.Services;
+using TerminalZoo.UI;
+
+var creators = new List<AnimalCreator>
+{
+    new LionCreator(),
+    new PenguinCreator(),
+    new SnakeCreator()
+};
+
+new Menu(creators).Run();
